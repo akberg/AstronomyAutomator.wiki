@@ -9,9 +9,4 @@ PLATO is a project by the European Space Agency. Read about it [here](http://sci
 Astronomyautomator is at the moment depending on a few third party programs:
 * [ASCOM-drivers](http://ascom-standards.org/Downloads/Index.htm)
 * [Maxim DL :(](http://diffractionlimited.com/product/maxim-dl/)
-## Future plans
-Astronomy Automator is an open source project, and anyone is welcome to use or contribute to it. However, we plan to remake the program in another language to ease maintenance and boost performance. This page will be updated accordingly.
-# Contact
-For information, help or tips, we are available on mail:
-* andreaskb98@gmail.com
-* tutlabrok@gmail.com
+
