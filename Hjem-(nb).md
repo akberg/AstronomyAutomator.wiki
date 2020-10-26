@@ -9,9 +9,4 @@ PLATO er et prosjekt hos det europeiske romforskningsrådet (ESA). Les om det [h
 Astronomyautomator avhenger av noen tredjepartsprogrammer:
 * [ASCOM-drivere](http://ascom-standards.org/Downloads/Index.htm)
 * [Maxim DL :(](http://diffractionlimited.com/product/maxim-dl/)
-## Fremtidsplaner
-Astronomy Automator er basert på åpen kildekode, og alle er velkomne til å bruke eller bidra til det. Men vi planlegger å bygge programmet på nytt i et annet språk for å lette vedlikehold og bedre prestasjon (og fordi vi har utviklet et særegent hat til VB og Maxim DL).
-# Kontakt
-For informasjon, hjelp eller tips, er vi tilgjengelige på e-post:
-* andreaskb98@gmail.com
-* tutlabrok@gmail.com
+
